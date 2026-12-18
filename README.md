@@ -37,7 +37,6 @@ A real-time, webcam-powered hand-tracking synthesizer built with **OpenCV**, **M
 ```text
 Computer_Vision_Controlled_Synth/
 ├── gesture_sound.py           # Main two-hand chord & sustain synthesizer
-├── gesture_recognizer.task    # Optional local MediaPipe model (downloaded if absent)
 ├── .gitignore
 └── README.md
 ```
@@ -66,7 +65,7 @@ Computer_Vision_Controlled_Synth/
    ```
 
 4. *(Optional)* **Pre-download the MediaPipe model locally**
-   The script downloads `gesture_recognizer.task` automatically on first run. If you'd prefer to fetch it directly (often faster and avoids Hugging Face warnings):
+   Fetch it directly (often faster and avoids Hugging Face warnings):
    ```bash
    curl -L -o gesture_recognizer.task \
      "[https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task](https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task)"
